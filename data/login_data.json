@@ -1,0 +1,4 @@
+[
+  {"username": "student", "password": "Password123", "expected": "Congratulations"},
+  {"username": "wrong_user", "password": "wrong_pass", "expected": "Your username is invalid"}
+]
